@@ -1,4 +1,4 @@
-See **Repository Layout** in [README.md](/README.md) for the layout of directories.
+See **Repository Layout** in [README.md](https://github.com/TYPuzzler/TYPuzzler.github.io#readme) for the layout of directories.
 
 ## How to obtain the source code
 
@@ -8,7 +8,7 @@ git clone https://github.com/TYPuzzler/TYPuzzler.github.io.git
 ```
 
 ## How to build
-In root directory of the projcet, run the following in a terminal to start:
+In root directory of the project, run the following in a terminal to start:
 ```
 npm install
 npm start

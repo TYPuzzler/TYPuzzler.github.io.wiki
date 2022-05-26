@@ -1,4 +1,4 @@
-See **Repository Layout** in [README.md](https://github.com/TYPuzzler/TYPuzzler.github.io#readme) for the layout of directories.
+See **Repository Layout** in [README.md](https://github.com/TYPuzzler/TYPuzzler.github.io#repository-layout) for the layout of directories.
 
 ## How to obtain the source code
 

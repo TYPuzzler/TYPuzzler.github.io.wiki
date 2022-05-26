@@ -1,5 +1,3 @@
-# User manual
-
 TYPuzzler is a browser app game for practicing typing, where you complete puzzles as you do typing exercises. Have fun learning typing!
 
 ## How to use

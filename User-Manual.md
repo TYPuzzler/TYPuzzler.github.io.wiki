@@ -19,4 +19,4 @@ Please go to https://github.com/TYPuzzler/TYPuzzler.github.io/issues, click “N
 
 ## Known Bugs
 
-- The website breaks if you refresh the typing page.
+- The website breaks if you refresh the page (for all pages except Home)

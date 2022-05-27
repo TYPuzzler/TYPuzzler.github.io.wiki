@@ -66,6 +66,9 @@ pipenv run test -v
    1. Add test files to ~/tests
    2. Commit with tag `ci-py`
 ## Project CI Testing
+
+We are using GitHub Actions for CI.
+
 1. Add JavaScript test files to ~/test and add Python test files to ~/tests
 2. Commit with tag `ci-build`
 

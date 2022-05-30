@@ -75,7 +75,7 @@ We are using GitHub Actions for CI.
 ## How to add new tests
 
 - For frontend react JS tests:  
-Add new js files to `~/test`. (Should change the directory name to testFrontend)
+Add new js files to `~/test`.
 
 - For backend python tests:  
-Add new python files to `~/test`. (testBackend)
+Add new python files to `~/test`.

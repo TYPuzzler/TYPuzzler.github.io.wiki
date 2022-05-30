@@ -37,7 +37,7 @@ npm test
    2. Commit with tag `ci-js`
 ### Python
 Run commands in a linux terminal from project root directory.
-1. Add test files to `~/tests`
+1. Add test files to `~/test`
 2. Install Homebrew:
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
@@ -63,7 +63,7 @@ python -m pip install pytest
 pipenv run test -v
 ```
 8. For CI testing:
-   1. Add test files to ~/tests
+   1. Add test files to ~/test
    2. Commit with tag `ci-py`
 ## Project CI Testing
 

@@ -17,6 +17,8 @@ The main functionalities of TYPuzzler are listed in [README.md](https://github.c
 
 Please go to https://github.com/TYPuzzler/TYPuzzler.github.io/issues, click “New issue,” and use the bug report template.
 
+Try clearing your data if you run into issues (click **Clear Data** from the home page).
+
 ## Known Bugs
 
 - The website breaks if you refresh the page (for all pages except Home)

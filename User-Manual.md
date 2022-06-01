@@ -7,6 +7,8 @@ Go to https://typuzzler.github.io/ from a web browser on a computer. Phones and 
 The main functionalities of TYPuzzler are listed in [README.md](https://github.com/TYPuzzler/TYPuzzler.github.io#app-goalsfunctionalities).
 
 ## How to play
+
+### Instructions
 - Click **Start Typing** from the home page.
 - When the typing exercise text appears, start typing whenever you want. Type the current character that’s highlighted in the text. If you enter the wrong character, the highlight will turn red. Your speed (words per minute) will be tracked starting from when you begin typing. Aim for perfect accuracy first, then try improving your speed!
 - When you finish the typing exercise, your words per minute and accuracy will be displayed. Click **Next**.
@@ -14,7 +16,7 @@ The main functionalities of TYPuzzler are listed in [README.md](https://github.c
 - Click **Type more** if you want to do another typing exercise and keep working for puzzle pieces.
 - Once you've completed a full puzzle, the full image will be displayed. Feel free to right click and save it if you want.
 
-
+### Other information to know
 - At any time, click **Home** to return to the home page.
 - From the home page, you can click **Clear data** to reset your progress.
 

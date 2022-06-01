@@ -14,6 +14,7 @@ The main functionalities of TYPuzzler are listed in [README.md](https://github.c
 - Click **Type more** if you want to do another typing exercise and keep working for puzzle pieces.
 - Once you've completed a full puzzle, the full image will be displayed. Feel free to right click and save it if you want.
 
+
 - At any time, click **Home** to return to the home page.
 - From the home page, you can click **Clear data** to reset your progress.
 

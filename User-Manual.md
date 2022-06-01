@@ -19,7 +19,7 @@ The main functionalities of TYPuzzler are listed in [README.md](https://github.c
 ### Other information to know
 - At any time, click **Home** to return to the home page.
 - From the home page, you can click **Clear data** to reset your progress.
-- There are three puzzles for you to try. They will each be given to you in order as you progress through them.
+- There are three puzzles for you to try. They will each be given to you in order. As you progress to the later puzzles, the typing exercise length increases, as does the number of puzzle pieces.
 - After you've completed the third puzzle, you must **Clear data** if you want to play through the puzzles again.
 
 ## How to report a bug
